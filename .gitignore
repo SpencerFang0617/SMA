@@ -1,0 +1,9 @@
+# 忽略所有執行檔
+*.exe
+agent
+agent_new
+
+# 忽略編譯產生的暫存檔
+agent_new.c
+*.o
+*.log
